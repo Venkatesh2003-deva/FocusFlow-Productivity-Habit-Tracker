@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusFlow | Productivity & Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="fade-in">
+    <h1>Focus<span>Flow</span></h1>
+    <p>Build better habits. Track your daily goals.</p>
+  </header>
+
+  <main>
+    <section class="pomodoro-timer slide-up">
+      <h3>Pomodoro Timer</h3>
+      <div id="timerDisplay" aria-live="polite">25:00</div>
+      <div class="timer-controls">
+        <button id="startTimerBtn" aria-pressed="false">Start</button>
+        <button id="resetTimerBtn">Reset</button>
+      </div>
+    </section>
+
+    <section class="habit-input slide-up">
+      <input type="text" id="habitInput" placeholder="Enter a new habit..." aria-label="New habit" />
+      <button id="addHabitBtn">Add Habit</button>
+    </section>
+
+    <section id="habitList" class="habit-list" aria-live="polite"></section>
+
+    <section class="motivation fade-in">
+      <h3 id="quote">“Focus on progress, not perfection.”</h3>
+      <div class="progress-container">
+        <h4>Progress</h4>
+        <div id="progressBar">
+          <div id="progressFill"></div>
+        </div>
+        <span id="progressText">0% Complete</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="slide-up">
+    <p>Built with ❤️ by <b><i>Venkatesh Muthyala</i></b></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
